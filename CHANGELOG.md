@@ -1,3 +1,10 @@
+## [2.0.40](https://github.com/WFCD/warframe-relic-data/compare/v2.0.39...v2.0.40) (2026-12-05)
+
+
+### Bug Fixes
+
+* **sec:** bump cross-spawn from 7.0.6 to 7.1.2 ([#456](https://github.com/WFCD/warframe-relic-data/issues/456)) ([79b9979](https://github.com/WFCD/warframe-relic-data/commit/79b9979dee99ed46bfaa1f183f92e13e06caedb9))
+
 ## [2.0.39](https://github.com/WFCD/warframe-relic-data/compare/v2.0.38...v2.0.39) (2026-11-03)
 
 
