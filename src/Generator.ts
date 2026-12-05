@@ -166,8 +166,7 @@ export class Generator {
         return x.i18n.en.name.toLowerCase() === rawReward.itemName.toLowerCase();
       });
       const isSpecial = ['Forma', 'Kuva', 'Exilus', 'Riven'].find((x) =>
-        rawReward.itemName.toLowerCase().includes(x.toLowerCase()),
-      );
+        rawReward.itemName.toLowerCase().includes(x.toLowerCase()));
       if (!(wfmInfo || isSpecial)) {
         logger.debug(`Failed to find wfm item for ${rawReward.itemName}`);
       }
