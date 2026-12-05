@@ -58,7 +58,6 @@ export default defineConfig(
   }),
   {
     rules: {
-      '@stylistic/array-bracket-spacing': ['error', 'never'],
       '@stylistic/max-len': [
         'error',
         {
@@ -69,7 +68,6 @@ export default defineConfig(
           ignoreUrls: true,
         },
       ],
-      '@stylistic/object-curly-spacing': ['error', 'always'],
     },
   },
   perfectionist.configs['recommended-natural'],
